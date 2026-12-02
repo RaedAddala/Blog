@@ -233,4 +233,4 @@ path = "github.com/adityatelange/hugo-PaperMod"
 # Single source of truth for the Hugo version: CI installs exactly this version, and an older
 # local Hugo refuses to build. Raised automatically by .github/workflows/update-dependencies.yml.
 [module.hugoVersion]
-min = "0.170.1"
+min = "0.171.0"
